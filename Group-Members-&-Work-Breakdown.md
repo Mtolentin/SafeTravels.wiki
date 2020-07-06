@@ -1,4 +1,4 @@
-### **Stefani Echeverria-Fenn - Application Lead**
+### **Stefani Echeverria-Fenn - Project Lead**
 ### **Kelvin Liew - Frontend Lead**
 ### **Jason Park - Backend Lead**
 ### **Matthew Tolentin - Project Float**
