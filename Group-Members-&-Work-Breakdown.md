@@ -1,13 +1,13 @@
-**Stefani Echeverria-Fenn - Application Lead**
-**Kelvin Liew - Frontend Lead**
-**Jason Park - Backend Lead**
-**Matthew Tolentin - Project Float**
+### **Stefani Echeverria-Fenn - Application Lead**
+### **Kelvin Liew - Frontend Lead**
+### **Jason Park - Backend Lead**
+### **Matthew Tolentin - Project Float**
 
 ## July 6 (4+ hours)
 * Create discussion board backend - **Jason / Matthew / Kelvin / Stefani**
 * Test board implementation / begin styling - **Kelvin**
 * Gather product seed data - **Stefani**
-* Create product index and gallery backend - **Jason / Matthew*
+* Create product index and gallery backend - **Jason / Matthew**
 
 
 ## July 7 (4+ hours)
