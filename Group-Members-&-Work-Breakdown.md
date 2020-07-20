@@ -5,16 +5,26 @@
 # Phase Two Itinerary
 
 ## July 20 (4 hours)
-* Research Bootsrap Library
+* Research Bootstrap Library **Kelvin**
+* Research Google Maps API **Jason**
+* Initialize new Events and Establishments (locations) backends **Matthew**
 
 ## July 21 (4 hours)
+* Incorporate Lat/Long entries for all locations for Google Maps **Jason**
+* Enhance styling of existing assets though Bootstrap **Kelvin**
+* Begin locations show page **Matthew**
 
 ## July 22 (4 hours)
+* Further Google Maps / Backend optimizations **Jason**
+* Style locations show page **Kelvin**
+* Redesign landing page message board to news feed **Matthew**
 
 ## July 23 (6 hours)
+* Final Testing and Debugging **Jason / Kelvin / Matthew **
+* Production README.md **Jason / Kelvin / Matthew **
 
 ## July 24 (3 hours)
-
+* Final review **Jason / Kelvin / Matthew **
 
 # Phase One Itinerary
 
@@ -42,5 +52,5 @@
 * Begin product show page styling - **Kelvin**
 
 ## July 11/12 (~6 hours total)
-* Finalize product show page styling - **Stefani / Matthew**
+* Finalize product show page styling - **Matthew**
 * Finish Testing and Debugging - **Kelvin / Jason / Matthew**
