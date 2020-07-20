@@ -1,4 +1,4 @@
-Welcome to the OurChoicesMatter wiki!
+Welcome to the SafeTravels wiki!
 
 ## Pages
 * [Project Overview](https://github.com/Mtolentin/OurChoicesMatter/wiki/Overview)
