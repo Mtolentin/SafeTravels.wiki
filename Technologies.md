@@ -6,7 +6,7 @@ SafeTravels is built with the MERN stack (MongoDB, Express, React, and Node) wit
 * MongoDB and Mongoose will be utilized to create and store our tables for users and products. 
 * Express will define the routes and controllers for the frontend to utilize to retrieve information. 
 
-# Frontend: React + Redux + Bootstrap API + Google Maps API
+# Frontend: React + Redux + Bootstrap + Google Maps API
 
 * React will be responsible for rendering the components for our pages.
 * Redux will be providing the data for our React Components.
