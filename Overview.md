@@ -1,1 +1,3 @@
 SafeTravels is the platform for all SF natives and visitors to discover thriving establishments and popular spots during the Coronavirus Pandemic. Incorporating the latest press releases from Federal, State, and County authorities as well as community feedback, the site is constantly updated to provide its visitors with the best options during this time of social distancing and public health.
+
+The landing page provides a map of the City, a browsing pane, and a scrollable feed of the latest updates either on COVID-19 research, trending locations, and highlighted businesses to make your next meal, stay, or activity that safest and most enjoyable as possible.
