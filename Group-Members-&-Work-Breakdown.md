@@ -20,11 +20,11 @@
 * Redesign landing page message board to news feed **Matthew**
 
 ## July 23 (6 hours)
-* Final Testing and Debugging **Jason / Kelvin / Matthew **
-* Production README.md **Jason / Kelvin / Matthew **
+* Final Testing and Debugging **Jason / Kelvin / Matthew**
+* Production README.md **Jason / Kelvin / Matthew**
 
 ## July 24 (3 hours)
-* Final review **Jason / Kelvin / Matthew **
+* Final review **Jason / Kelvin / Matthew**
 
 # Phase One Itinerary
 
