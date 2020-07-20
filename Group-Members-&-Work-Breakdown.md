@@ -2,6 +2,19 @@
 ### **Jason Park - Backend Lead**
 ### **Matthew Tolentin - Project Float**
 
+# Phase Two Itinerary
+
+## July 20 (4 hours)
+* Research Bootsrap Library
+
+## July 21 (4 hours)
+
+## July 22 (4 hours)
+
+## July 23 (6 hours)
+
+## July 24 (3 hours)
+
 
 # Phase One Itinerary
 
