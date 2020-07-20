@@ -17,7 +17,7 @@
 ## July 22 (4 hours)
 * Further Google Maps / Backend optimizations - **Jason**
 * Style locations show page - **Kelvin**
-* Redesign landing page message board to news feed **Matthew**
+* Redesign landing page message board to news feed - **Matthew**
 
 ## July 23 (6 hours)
 * Final Testing and Debugging - **Jason / Kelvin / Matthew**
